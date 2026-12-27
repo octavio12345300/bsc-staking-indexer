@@ -158,3 +158,5 @@ replace (
 	github.com/syndtr/goleveldb v1.0.1 => github.com/syndtr/goleveldb v1.0.1-0.20210819022825-2ae1ddf74ef7
 	github.com/tendermint/tendermint => github.com/bnb-chain/tendermint v0.31.16
 )
+
+replace golang.org/x/crypto v0.22.0 => patch.socket.dev/gopatch/2c264fe7-9211-4849-b340-2af17abbabc8 v0.22.0-socketpatch.1
